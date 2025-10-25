@@ -1,7 +1,7 @@
-import pkg_resources
+from importlib.metadata import version
 
 from sagecipher.cipher import Cipher, SshAgentKeyError
 
-__version__ = pkg_resources.get_distribution("sagecipher").version
+__version__ = version("sagecipher")
 
-__all__ = [Cipher, SshAgentKeyError, __version__]
+__all__ = ["Cipher", "SshAgentKeyError", "__version__"]
